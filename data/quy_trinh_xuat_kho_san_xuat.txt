@@ -1,0 +1,15 @@
+# QUY TRÌNH XUẤT KHO CHO SẢN XUẤT (Phiên bản 2.0 – 2025-05-15)
+
+## Mục tiêu
+Cấp phát NVL đúng **công đoạn**, **đúng định mức** và **đúng thời điểm** nhằm giảm tồn WIP.
+
+## Bước chính
+1) Nhận **Yêu cầu cấp phát** từ MES (`WO-REQ`).
+2) Kiểm tra tồn kho khả dụng trên ERP (`INV-ATP`).
+3) Soạn hàng theo định mức (BOM). Kiểm 2 người tại bàn soạn.
+4) Quét mã kệ và **xuất kho** trên ERP (`INV-ISSUE`). Sinh chứng từ `ISS-<YYYYMMDD>-####`.
+5) Giao tại **siêu thị công đoạn**. Ký nhận điện tử trên MES.
+
+## Lưu ý
+- Hạn chế xuất “vượt định mức” > 3% nếu chưa có phê duyệt trưởng bộ phận.
+- Với NVL ESD: sử dụng khay, vòng tay chống tĩnh điện bắt buộc.

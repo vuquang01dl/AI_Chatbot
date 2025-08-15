@@ -1,0 +1,11 @@
+# DANH MỤC TIVI 2024 (Tham khảo demo cho nhận dạng/tra cứu)
+
+| Thương hiệu | Dòng | Kích thước | Tấm nền | Ghi chú |
+|------------|------|------------|--------|--------|
+| Samsung    | S90C | 55/65      | OLED   | Hỗ trợ HDR10+, Tizen |
+| LG         | C3   | 48/55/65   | OLED   | Dolby Vision, webOS |
+| Sony       | X90L | 55/65/75   | VA     | Google TV |
+| TCL        | C845 | 55/65/75   | Mini-LED | Google TV |
+| Hisense    | U7KQ | 55/65      | ULED   | Google TV |
+| Xiaomi     | A Pro| 55/65      | IPS/VA | Android TV |
+| Panasonic  | LZ1000| 55/65     | OLED   | Dolby Vision IQ |

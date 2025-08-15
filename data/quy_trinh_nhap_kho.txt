@@ -1,0 +1,33 @@
+# QUY TRÌNH NHẬP KHO (Phiên bản 1.2 – áp dụng từ 2025-06-01)
+
+## Mục tiêu
+Đảm bảo hàng hóa vào kho được **kiểm đếm đủ**, **đúng chất lượng** và **ghi nhận chính xác** trên hệ thống ERP.
+
+## Phạm vi
+Áp dụng cho tất cả lô hàng nguyên vật liệu và linh kiện điện tử nhập tại Kho Trung Tâm.
+
+## Bước thực hiện
+1) **Nhận hàng**: Bảo vệ xác nhận xe và số seal. Kho ký nhận "Phiếu giao hàng".
+2) **Kiểm đếm vật lý** (Tổ kho): So sánh **PO** và **Packing List**. Sai lệch > 1% phải lập biên bản.
+3) **Kiểm tra chất lượng đầu vào (IQC)**:
+   - Lấy mẫu theo AQL 1.0.
+   - Chụp ảnh nhãn lô và dán tem "IQC-PASS" hoặc "IQC-HOLD".
+4) **Ghi nhận ERP** (Module: `INV-RECEIVE`):
+   - Nhập mã vật tư (SKU), số lô, hạn dùng (nếu có).
+   - Hệ thống sinh **GRN** (Goods Received Note) và cập nhật tồn kho khả dụng.
+5) **Dán tem kho & lưu bãi**:
+   - Quy tắc bày hàng: FIFO; với vật tư có hạn dùng → FEFO.
+   - Kệ A dành cho linh kiện điện tử chống tĩnh điện (ESD).
+
+## Tài liệu liên quan
+- SOP-IQC-02 (Kiểm tra chất lượng đầu vào)
+- HDSD-ERP-INV-RECEIVE v3.0
+- BM-BIEN-BAN-SAI-LECH-2025
+
+## Ngoại lệ
+- Hàng khẩn (PRIORITY-RED): có thể bỏ qua bước 3 nhưng **phải kiểm 100% tại line** trong 24h.
+- Hàng trả về: bắt buộc cách ly khu vực **RETURN-HOLD**.
+
+## Câu hỏi thường gặp
+- **Q:** Khi nào tạo GRN? **A:** Sau khi IQC-PASS hoặc được Canslim cho hàng khẩn.
+- **Q:** Lỗi nhãn nhà cung cấp? **A:** Tạo ticket tới IQC và dán tem tạm theo SOP-IQC-02.

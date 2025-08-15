@@ -1,0 +1,7 @@
+# QUY ĐỊNH AN TOÀN KHU SẢN XUẤT (EHS-2025-03)
+
+1) Bắt buộc **mũ, giày bảo hộ**, áo phản quang khi vào xưởng.
+2) Khu vực ESD: đeo vòng tay chống tĩnh điện, kiểm tra bắn súng ESD < 1.5kΩ.
+3) Lối thoát hiểm luôn thông suốt; không chặn bằng pallet/hàng.
+4) Hóa chất: nhãn GHS đầy đủ; khay hứng tràn; MSDS đặt cạnh khu sử dụng.
+5) Đào tạo an toàn hằng quý; ghi danh bắt buộc trên LMS.

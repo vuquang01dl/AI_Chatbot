@@ -1,0 +1,18 @@
+# FAQ IT HELPDESK (Cập nhật 2025-07-10)
+
+## 1. Không vào được VPN
+- Kiểm tra cài đặt GlobalProtect → trạng thái "Connected".
+- Nếu lỗi 720/721: xóa profile, đăng nhập lại bằng SSO.
+- Đường dẫn tải: Portal IT / VPN / GlobalProtect 6.x.
+
+## 2. Email không gửi được tệp > 25MB
+- Dùng OneDrive → "Share link".
+- Chính sách mail chặn file thực thi (.exe, .bat).
+
+## 3. Truy cập ERP chậm
+- Khuyến nghị trình duyệt Edge v127+, bật chế độ IE Mode cho trang `erp.internal`.
+- Báo giờ cao điểm: 9:00–11:00; 14:00–16:00.
+
+## 4. Đặt thiết bị
+- Form: IT-REQ-DEVICE-01.
+- Chu kỳ cấp mới laptop: 36 tháng.

@@ -1,0 +1,6 @@
+# TỪ ĐIỂN DỰ ÁN NỘI BỘ (bí danh & mô tả ngắn)
+
+- **BLUEBIRD**: Hệ thống giám sát dây chuyền bằng camera AI; xuất báo cáo OEE theo ca.
+- **REDPANDA**: Ứng dụng “quản gia AI” tại bàn làm việc – wake word, tóm tắt họp, nhắc việc.
+- **ORCHID**: Nền tảng RAG cho tài liệu kỹ thuật; tích hợp ERP/MES để trả lời ngữ cảnh.
+- **NEBULA**: Dashboard vận hành kho thời gian thực; cảnh báo lệch tồn > 5%.
